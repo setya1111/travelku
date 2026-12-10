@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajah Nusantara - Website Travel</title>
+  <style>
+    :root {
+      --primary: #0e7c86;
+      --accent: #f4a261;
+      --dark: #1d3557;
+      --light: #f7f9fb;
+      --text: #333;
+      --white: #ffffff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: var(--light);
+    }
+
+    header {
+      background: var(--dark);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .logo { font-size: 1.4rem; font-weight: bold; }
+
+    nav ul { list-style: none; display: flex; gap: 20px; flex-wrap: wrap; }
+
+    nav a { color: var(--white); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+
+    .hero {
+      background: linear-gradient(rgba(29,53,87,0.6), rgba(29,53,87,0.6)),
+                  linear-gradient(135deg, #0e7c86, #1d3557);
+      color: var(--white);
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 { font-size: 2.6rem; margin-bottom: 12px; }
+    .hero p { font-size: 1.1rem; max-width: 600px; margin: auto; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 24px;
+      background: var(--accent);
+      color: var(--dark);
+      padding: 12px 28px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--dark);
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .card-img {
+      height: 160px;
+      background: var(--primary);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+
+    .card-body { padding: 20px; }
+    .card-body h3 { color: var(--dark); margin-bottom: 8px; }
+
+    .tips { background: var(--white); }
+
+    .tips ol { max-width: 700px; margin: auto; padding-left: 20px; }
+    .tips li { margin-bottom: 12px; }
+
+    .about p { max-width: 700px; margin: auto; text-align: center; }
+
+    .contact-form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+
+    .contact-form button {
+      background: var(--primary);
+      color: var(--white);
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover { background: var(--dark); }
+
+    footer {
+      background: var(--dark);
+      color: var(--white);
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      .hero { padding: 70px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Jelajah Nusantara</div>
+      <ul>
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#destinasi">Destinasi</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h1>Temukan Keindahan Indonesia</h1>
+    <p>Panduan singkat untuk menjelajahi destinasi wisata favorit di Nusantara, lengkap dengan tips perjalanan.</p>
+    <a href="#destinasi" class="btn">Lihat Destinasi</a>
+  </div>
+
+  <section id="destinasi">
+    <h2>Destinasi Populer</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-img">🏝️</div>
+        <div class="card-body">
+          <h3>Bali</h3>
+          <p>Pantai indah, budaya yang kuat, dan pemandangan sawah yang menenangkan. Cocok untuk liburan keluarga maupun solo traveling.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img">🏔️</div>
+        <div class="card-body">
+          <h3>Yogyakarta</h3>
+          <p>Kota budaya dengan Candi Borobudur dan Prambanan, kuliner khas, dan suasana kota yang ramah untuk pelajar.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-img">🌋</div>
+        <div class="card-body">
+          <h3>Bromo</h3>
+          <p>Gunung berapi dengan lautan pasir dan sunrise yang memukau. Pastikan membawa jaket tebal saat berkunjung.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" class="tips">
+    <h2>Tips Traveling</h2>
+    <ol>
+      <li>Rencanakan itinerary sebelum berangkat, termasuk jam buka tempat wisata.</li>
+      <li>Siapkan anggaran dan simpan sebagian untuk kebutuhan tak terduga.</li>
+      <li>Bawa perlengkapan dasar seperti obat-obatan, power bank, dan pakaian yang sesuai cuaca.</li>
+      <li>Hormati adat dan budaya setempat, terutama saat berkunjung ke tempat ibadah.</li>
+      <li>Cari transportasi lokal yang aman dan terpercaya.</li>
+    </ol>
+  </section>
+
+  <section id="tentang" class="about">
+    <h2>Tentang Website Ini</h2>
+    <p>Website ini dibuat sebagai tugas kuliah untuk memperkenalkan destinasi wisata di Indonesia. Isi konten dapat disesuaikan dengan topik dan sumber referensi yang digunakan.</p>
+  </section>
+
+  <section id="kontak">
+    <h2>Hubungi Kami</h2>
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda sudah terkirim.'); this.reset();">
+      <input type="text" placeholder="Nama Anda" required>
+      <input type="email" placeholder="Email Anda" required>
+      <textarea rows="4" placeholder="Pesan Anda" required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Jelajah Nusantara. Tugas Kuliah.</p>
+  </footer>
+
+</body>
+</html>
